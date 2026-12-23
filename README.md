@@ -93,14 +93,20 @@ For an inductor ripple current of $\Delta I_L \approx 0.18\text{ A}$ at $f_{\tex
 
 ## PCB Layout (2-Layer)
 
-![PCB Layout](images/pcb_layout.png)
+
+<img width="1677" height="1027" alt="image" src="https://github.com/user-attachments/assets/2c33268f-a051-4978-abf2-0660aad33a1b" />
+
+<img width="1207" height="990" alt="image" src="https://github.com/user-attachments/assets/4f5e7e8c-09d2-44cd-b47d-e9cda6dd61ad" />
+
+
+
 <!-- Replace `images/pcb_layout.png` with your top/bottom PCB render or 3D view -->
 
 ---
 
 ## Expected Simulation
 
-![ngspice Transient Simulation](images/simulation.png)
+<img width="748" height="495" alt="image" src="https://github.com/user-attachments/assets/28a85d51-5105-4ff5-99e7-65605c381261" />
 <!-- Replace `images/simulation.png` with your KiCad ngspice transient waveform plot -->
 
 A 2.0 ms transient simulation in **KiCad (ngspice)** was run on the output LC stage (`L = 33 µH`, `C = 22 µF`), `10 Ω` load (`0.5 A`), and feedback divider (`97.6 kΩ / 13.3 kΩ`) using a 500 kHz pulse drive, confirming:
