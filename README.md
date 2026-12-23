@@ -69,7 +69,8 @@ For an inductor ripple current of $\Delta I_L \approx 0.18\text{ A}$ at $f_{\tex
 
 ## Schematic Diagram
 
-![Schematic Diagram]()
+![Schematic Diagram](<img width="752" height="483" alt="image" src="https://github.com/user-attachments/assets/fb746506-24f8-4687-8e0c-3becd5484910" />
+)
 <!-- Replace `images/schematic.png` with your exported KiCad schematic image -->
 
 ---
